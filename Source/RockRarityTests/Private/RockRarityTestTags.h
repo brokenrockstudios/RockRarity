@@ -1,4 +1,4 @@
-// Copyright Broken Rock Studios LLC. All Rights Reserved.
+// Copyright (c) 2026 Broken Rock Studios LLC. Licensed under the MIT License, see LICENSE.
 
 #pragma once
 
